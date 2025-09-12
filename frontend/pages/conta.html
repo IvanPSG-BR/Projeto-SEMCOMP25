@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Favicon -->
+     <link rel="icon" href="img/favicon/favicon-32x32.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stoody</title>
+
+    <!-- Manifest -->
+    <link rel="manifest" href="img/favicon/manifest.json" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+    <header class="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Navegação principal">
+            <div class="nav__brand">
+                <img 
+                    src="../img/logo/Logo.png"
+                    alt="Stoody - Logo" class="nav__logo" height="120">
+            </div>
+
+            <!-- Menu hambúrguer para mobile -->
+             <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu navegação">
+                <span class="nav__toggle-icon"></span>
+             </button>
+             <ul class="nav__item" role="none">
+                <li>
+                    <a href="../index.html" class="na__link" role="menuitem">Início</a>
+                </li>                
+                <li>
+                <li class="nav__item" role="none">
+                    <button class="theme-toggle" aria-label="Alternar modo escuro" title="Alternar entre modo claro e escuro">
+                        <span class="theme-toggle__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-moon-fill" viewBox="0 0 16 16">
+  <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+</svg></span>
+                    </button>
+                </li>
+             </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+     <main id="main-content" role="main">
+        <!-- Seção de Contato -->
+        <section id="contato" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section__title">Entre para ler os livros</h2>
+                <p class="section__description">
+                    Pronto para ler ?
+                </p>
+                <br>
+                    <form class="contact__form" novalidate aria-label="Formulário de contato">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nome completo</label>
+                            <input type="text" id="name" name="name" class="form__input" required
+                                   aria-describedby="name-error" autocomplete="name">
+                            <div id="name-error" class="form__error" role="alert" aria-live="polite"></div>
+                        </div>
+                        <a href="livros.html"
+                        Enviar mensagem>
+                        <button type="submit" class="btn btn--primary btn--full-width">
+                        </button>
+                        </a>
+                        </form>
+                        <div id="form-success" class="form__success" role="alert" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <img src=" https://via.placeholder.com/120x40/2D5A27/FFFFFF?text=Stoody"
+                         alt="Stoody Solutions" class="footer__logo" width="120" height="40">
+                    <p class="footer__description">
+                        Stoody para um futuro melhor.
+                    </p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Empresa</h3>
+                        <ul class="footer__list">
+                            <li><a href="#sobre" class="footer__link">Sobre nós</a></li>
+                            <li><a href="#contato" class="footer__link">Contato</a></li>
+                            <li><a href="#" class="footer__link">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    © 2025 Stoody. Todos os direitos reservados.
+                </p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link">Política de Privacidade</a>
+                    <a href="#" class="footer__legal-link">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="../js/scrpit.js" defer></script>
+</body>
+</html>
